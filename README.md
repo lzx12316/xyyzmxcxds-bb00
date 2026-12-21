@@ -2,16 +2,15 @@
 
 > 🎓 **计算机毕业设计 · 小演员招募小程序的设计与开发33d98**
 >
-> 本仓库只放**项目介绍 + 运行截图**（截图是站点带水印的原图，存在仓库 `images/` 里）。
+> 本仓库只放**项目介绍 + 运行截图**（截图存放在仓库 `images/` 目录）。
 >
-> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：[点我获取](https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github)**
+> 👉 **完整可运行源码 / 数据库脚本 / 部署文档：请加微信 ir9372 获取**
 >
-> 💬 咨询微信：**ir9372**　|　🌐 更多项目：[极客代码 geekcode.top](https://geekcode.top/?utm_source=github)
+> 💬 咨询微信：**ir9372**（备注：项目名）
 >
-> 📌 项目详情页：<https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github>
+> 📌 更多项目欢迎加微信咨询
 
-
-<table><td width="230" align="center"><a href="https://geekcode.top/?utm_source=github"><img src="images/25.jpg" alt="微信名片" width="220"></a><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 点上方任意截图，直接跳到 <b>极客代码 geekcode.top</b> 详情页</td></table>
+<table><td width="230" align="center"><img src="images/25.jpg" alt="微信名片" width="220"><br><b>扫码加微信 ir9372</b></td><td valign="middle">📦 源码 = 项目介绍 + 全部运行截图 + 数据库 + 部署文档<br>👉 需要源码 / 部署 / 答疑，请扫码或搜索微信号 <b>ir9372</b></td></table>
 
 ---
 
@@ -35,7 +34,7 @@
 </ul>
 <h3>3. 交互方式</h3>
 <p>前后端通过 HTTP/HTTPS 协议进行通信，遵循 RESTful API 设计规范。小程序端发送 JSON 格式请求，后端 Controller 层接收并处理后返回统一格式的 JSON 响应数据。</p>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/01.jpg" alt="架构图"></a></p>
+<p><img src="images/01.jpg" alt="架构图"></p>
 <h2>功能模块</h2>
 <p>根据代码上下文中的 Controller 列表及截图功能，系统主要划分为小程序用户端功能和 Web 后台管理功能。</p>
 <h3>1. 微信小程序端功能</h3>
@@ -139,42 +138,42 @@
 <h2>六、功能模块截图</h2>
 <h3>微信小程序用户端</h3>
 <div>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/02.jpg" alt="小程序-登录"></a><figcaption>小程序-登录</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/03.jpg" alt="小程序-个人信息"></a><figcaption>小程序-个人信息</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/04.jpg" alt="小程序-钱包列表"></a><figcaption>小程序-钱包列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/05.jpg" alt="小程序-首页"></a><figcaption>小程序-首页</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/06.jpg" alt="小程序-通告"></a><figcaption>小程序-通告</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/07.jpg" alt="小程序-我的"></a><figcaption>小程序-我的</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/08.jpg" alt="小程序-我要报名列表"></a><figcaption>小程序-我要报名列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/09.jpg" alt="小程序-消息回复列表"></a><figcaption>小程序-消息回复列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/10.jpg" alt="小程序-消息列表"></a><figcaption>小程序-消息列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/11.jpg" alt="小程序-小明星展示"></a><figcaption>小程序-小明星展示</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/12.jpg" alt="小程序-注册"></a><figcaption>小程序-注册</figcaption></figure>
+<figure><img src="images/02.jpg" alt="小程序-登录"><figcaption>小程序-登录</figcaption></figure>
+<figure><img src="images/03.jpg" alt="小程序-个人信息"><figcaption>小程序-个人信息</figcaption></figure>
+<figure><img src="images/04.jpg" alt="小程序-钱包列表"><figcaption>小程序-钱包列表</figcaption></figure>
+<figure><img src="images/05.jpg" alt="小程序-首页"><figcaption>小程序-首页</figcaption></figure>
+<figure><img src="images/06.jpg" alt="小程序-通告"><figcaption>小程序-通告</figcaption></figure>
+<figure><img src="images/07.jpg" alt="小程序-我的"><figcaption>小程序-我的</figcaption></figure>
+<figure><img src="images/08.jpg" alt="小程序-我要报名列表"><figcaption>小程序-我要报名列表</figcaption></figure>
+<figure><img src="images/09.jpg" alt="小程序-消息回复列表"><figcaption>小程序-消息回复列表</figcaption></figure>
+<figure><img src="images/10.jpg" alt="小程序-消息列表"><figcaption>小程序-消息列表</figcaption></figure>
+<figure><img src="images/11.jpg" alt="小程序-小明星展示"><figcaption>小程序-小明星展示</figcaption></figure>
+<figure><img src="images/12.jpg" alt="小程序-注册"><figcaption>小程序-注册</figcaption></figure>
 </div>
 <h3>微信小程序管理端</h3>
 <div>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/13.jpg" alt="小程序-管理端-报名状态列表"></a><figcaption>小程序-管理端-报名状态列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/14.jpg" alt="小程序-管理端-商家列表"></a><figcaption>小程序-管理端-商家列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/15.jpg" alt="小程序-管理端-通告状态列表"></a><figcaption>小程序-管理端-通告状态列表</figcaption></figure>
-<figure><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/16.jpg" alt="小程序-管理端-小演员列表"></a><figcaption>小程序-管理端-小演员列表</figcaption></figure>
+<figure><img src="images/13.jpg" alt="小程序-管理端-报名状态列表"><figcaption>小程序-管理端-报名状态列表</figcaption></figure>
+<figure><img src="images/14.jpg" alt="小程序-管理端-商家列表"><figcaption>小程序-管理端-商家列表</figcaption></figure>
+<figure><img src="images/15.jpg" alt="小程序-管理端-通告状态列表"><figcaption>小程序-管理端-通告状态列表</figcaption></figure>
+<figure><img src="images/16.jpg" alt="小程序-管理端-小演员列表"><figcaption>小程序-管理端-小演员列表</figcaption></figure>
 </div>
 <h3>后台管理端</h3>
 <h4>后台-报名状态</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/17.jpg" alt="后台-报名状态"></a></p>
+<p><img src="images/17.jpg" alt="后台-报名状态"></p>
 <h4>后台-登录页</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/18.jpg" alt="后台-登录页"></a></p>
+<p><img src="images/18.jpg" alt="后台-登录页"></p>
 <h4>后台首页</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/19.jpg" alt="后台首页"></a></p>
+<p><img src="images/19.jpg" alt="后台首页"></p>
 <h4>后台-通告</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/20.jpg" alt="后台-通告"></a></p>
+<p><img src="images/20.jpg" alt="后台-通告"></p>
 <h4>后台-通告状态</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/21.jpg" alt="后台-通告状态"></a></p>
+<p><img src="images/21.jpg" alt="后台-通告状态"></p>
 <h4>后台-消息回复</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/22.jpg" alt="后台-消息回复"></a></p>
+<p><img src="images/22.jpg" alt="后台-消息回复"></p>
 <h4>后台-小明星展示</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/23.jpg" alt="后台-小明星展示"></a></p>
+<p><img src="images/23.jpg" alt="后台-小明星展示"></p>
 <h4>后台-小演员</h4>
-<p><a href="https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github" title="查看完整源码"><img src="images/24.jpg" alt="后台-小演员"></a></p>
+<p><img src="images/24.jpg" alt="后台-小演员"></p>
 
 ---
 
@@ -183,9 +182,8 @@
 | 项目 | 说明 |
 | --- | --- |
 | 项目名 | 小演员招募小程序的设计与开发33d98 |
-| 运行截图 | 本文 24 张（站点带水印原图，仓库 `images/` 目录） |
-| 完整源码 | [https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github](https://geekcode.top/archives/%E5%B0%8F%E6%BC%94%E5%91%98%E6%8B%9B%E5%8B%9F%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%9133d98?utm_source=github) |
-| 咨询微信 | **ir9372**（备注：jingpin-yuanma） |
-| 更多项目 | [极客代码 geekcode.top](https://geekcode.top/?utm_source=github) |
+| 运行截图 | 本文 24 张（仓库 `images/` 目录） |
+| 获取源码 | 加微信 **ir9372**（备注：项目名） |
+| 更多项目 | 加微信 **ir9372** 咨询 |
 
 > 需要源码、部署、改配置、跑不起来等问题，加微信 ir9372 沟通，说明项目名即可。
